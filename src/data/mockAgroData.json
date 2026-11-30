@@ -1,0 +1,118 @@
+{
+  "mandiPrices": {
+    "cotton": {
+      "keywords": [
+        "pathi",
+        "patti",
+        "cotton",
+        "పత్తి",
+        "कपास",
+        "பருத்தி"
+      ],
+      "name": {
+        "te-IN": "పత్తి (Cotton)",
+        "hi-IN": "कपास (Cotton)",
+        "ta-IN": "பருத்தி (Cotton)"
+      },
+      "mandi": "Guntur",
+      "price": "7,200",
+      "reply": {
+        "te-IN": "Guntur mandi lo pathi kwintal ku 7,200 rupayalu undi.",
+        "hi-IN": "Guntur mandi mein kapas ka bhav 7,200 rupaye prati quintal hai.",
+        "ta-IN": "Guntur sandhaiyil paruthi quintal 7,200 rubai ullathu."
+      }
+    },
+    "chilli": {
+      "keywords": [
+        "mirchi",
+        "mirapa",
+        "chilli",
+        "మిర్చి",
+        "మిరప",
+        "मिर्च",
+        "மிளகாய்"
+      ],
+      "name": {
+        "te-IN": "మిర్చి (Chilli)",
+        "hi-IN": "मिर्च (Chilli)",
+        "ta-IN": "மிளகாய் (Chilli)"
+      },
+      "mandi": "Guntur",
+      "price": "18,500",
+      "reply": {
+        "te-IN": "Guntur mandi lo Teja mirchi kwintal ku 18,500 rupayalu undi.",
+        "hi-IN": "Guntur mandi mein mirchi ka bhav 18,500 rupaye prati quintal hai.",
+        "ta-IN": "Guntur sandhaiyil milagai quintal 18,500 rubai ullathu."
+      }
+    },
+    "paddy": {
+      "keywords": [
+        "vari",
+        "dhanyam",
+        "paddy",
+        "rice",
+        "వరి",
+        "ధాన్యం",
+        "धान",
+        "நெல்"
+      ],
+      "name": {
+        "te-IN": "వరి (Paddy)",
+        "hi-IN": "धान (Paddy)",
+        "ta-IN": "நெல் (Paddy)"
+      },
+      "mandi": "Eluru",
+      "price": "2,320",
+      "reply": {
+        "te-IN": "Eluru mandi lo vari kwintal ku 2,320 rupayalu undi.",
+        "hi-IN": "Eluru mandi mein dhan ka bhav 2,320 rupaye prati quintal hai.",
+        "ta-IN": "Eluru sandhaiyil nel quintal 2,320 rubai ullathu."
+      }
+    },
+    "maize": {
+      "keywords": [
+        "mokka",
+        "jonna",
+        "maize",
+        "corn",
+        "మొక్కజొన్న",
+        "मक्का",
+        "மக்காச்சோளம்"
+      ],
+      "name": {
+        "te-IN": "మొక్కజొన్న (Maize)",
+        "hi-IN": "मक्का (Maize)",
+        "ta-IN": "மக்காச்சோளம் (Maize)"
+      },
+      "mandi": "Kurnool",
+      "price": "2,150",
+      "reply": {
+        "te-IN": "Kurnool mandi lo mokkajonna kwintal ku 2,150 rupayalu undi.",
+        "hi-IN": "Kurnool mandi mein makka ka bhav 2,150 rupaye prati quintal hai.",
+        "ta-IN": "Kurnool sandhaiyil makkacholam quintal 2,150 rubai ullathu."
+      }
+    }
+  },
+  "weather": {
+    "te-IN": "Repu vaana padey avakasam undi. Ee roju mandu kottakandi, kotha panulu vayida veyandi.",
+    "hi-IN": "Kal barish hone ki sambhavana hai. Aaj dawai ka chhidkav na karein.",
+    "ta-IN": "Naalai mazhai peyya vaaippu ullathu. Indru marundhu adikka vendam."
+  },
+  "pestAdvice": {
+    "cotton": {
+      "te-IN": "Pathi lo gulabi purugu kosam neem oil 5 ml okka liter neetilo kalipi pichikari cheyandi.",
+      "hi-IN": "Kapas mein gulabi sundi ke liye neem oil 5 ml prati liter paani mein milakar chhidkein.",
+      "ta-IN": "Paruthiyil ilam sivappu puzhuvukku veppennai 5 ml oru liter thanneeril kalandhu adikkavum."
+    },
+    "chilli": {
+      "te-IN": "Mirchi lo mudatha tegulu kosam yellow sticky traps pettandi mariyu neem oil vadandi.",
+      "hi-IN": "Mirch mein patti modak rog ke liye peele chipakne wale card lagayein.",
+      "ta-IN": "Milagaiyil ilai suruttal noikku manjal ottum attai vaikkavum."
+    },
+    "default": {
+      "te-IN": "Mee panta aaku meeda purugu unte, munduga neem oil spray cheyandi. Ekkuva unte gram agriculture officer ni kalavandi.",
+      "hi-IN": "Fasal par keede dikhne par pehle neem oil ka chhidkav karein ya krishi adhikari se milein.",
+      "ta-IN": "Payiril poochi irundhal mudhalil veppennai thelikkavum alladhu velan adhigariyai anugavum."
+    }
+  }
+}
